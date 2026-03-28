@@ -1,0 +1,7 @@
+# Background image (not included — user must provide their own Zoro wallpaper)
+assets/background.jpg
+assets/background.png
+assets/background.webp
+
+# KDE user config overrides
+theme.conf.user
